@@ -1,0 +1,30 @@
+{
+  "status": "complete",
+  "total_active_seconds": 61635.772849196,
+  "total_active_hours": 17.121048013665554,
+  "total_active_hms": "17:07:16",
+  "current_session_seconds": 61004.87633674,
+  "first_start_utc": "2026-11-20T11:43:32.895546+00:00",
+  "last_update_utc": "2026-11-21T05:08:44.983742+00:00",
+  "last_update_hong_kong": "2026-11-21T13:08:44.983742+08:00",
+  "elapsed_including_pauses_seconds": 62712.088196,
+  "elapsed_including_pauses_hms": "17:25:12",
+  "unconfirmed_interruption": true,
+  "heartbeat_seconds": 30,
+  "scope": "Formal run initialization, checkpoint loading, training, validation and saving; excludes preflight and time between sessions.",
+  "sessions": [
+    {
+      "start_utc": "2026-11-20T11:43:32.895546+00:00",
+      "status": "interrupted_unconfirmed",
+      "seconds": 630.896512456,
+      "last_update_utc": "2026-11-20T11:54:03.792039+00:00"
+    },
+    {
+      "start_utc": "2026-11-20T12:02:44.398128+00:00",
+      "status": "complete",
+      "seconds": 61004.87633674,
+      "last_update_utc": "2026-11-21T05:08:44.983742+00:00",
+      "end_utc": "2026-11-21T05:08:44.983742+00:00"
+    }
+  ]
+}
